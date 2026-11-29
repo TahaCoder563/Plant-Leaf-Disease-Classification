@@ -1,0 +1,4 @@
+model,test_images,test_accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1
+39-class Baseline MobileNetV2,8351,0.947072,0.938626,0.938638,0.936653,0.950324,0.947072,0.947519
+39-class Fine-Tuned MobileNetV2,8351,0.952341,0.943142,0.949054,0.944564,0.956287,0.952341,0.953246
+39-class Augmentation v2 (2 epochs),8351,0.877859,0.877385,0.861488,0.844032,0.912342,0.877859,0.877799

@@ -1,0 +1,72 @@
+{
+  "total_evaluated": 997,
+  "class_names": [
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___healthy"
+  ],
+  "accuracy": 0.9368104312938816,
+  "macro_avg": {
+    "precision": 0.9309559094970361,
+    "recall": 0.9110106344367015,
+    "f1_score": 0.9184544235033651
+  },
+  "weighted_avg": {
+    "precision": 0.9352157929847175,
+    "recall": 0.9368104312938816,
+    "f1_score": 0.9343349289384056
+  },
+  "per_class": {
+    "Tomato___Bacterial_spot": {
+      "precision": 0.9351032448377581,
+      "recall": 0.990625,
+      "f1_score": 0.9620637329286799,
+      "support": 320
+    },
+    "Tomato___Early_blight": {
+      "precision": 0.8842975206611571,
+      "recall": 0.7133333333333334,
+      "f1_score": 0.7896678966789669,
+      "support": 150
+    },
+    "Tomato___Late_blight": {
+      "precision": 0.9249146757679181,
+      "recall": 0.9442508710801394,
+      "f1_score": 0.9344827586206897,
+      "support": 287
+    },
+    "Tomato___healthy": {
+      "precision": 0.9795081967213115,
+      "recall": 0.9958333333333333,
+      "f1_score": 0.987603305785124,
+      "support": 240
+    }
+  },
+  "confusion_matrix": [
+    [
+      317,
+      1,
+      2,
+      0
+    ],
+    [
+      20,
+      107,
+      19,
+      4
+    ],
+    [
+      2,
+      13,
+      271,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      239
+    ]
+  ]
+}

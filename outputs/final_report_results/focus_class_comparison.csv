@@ -1,0 +1,7 @@
+class_name,model,precision,recall,f1_score,support
+Tomato___Early_blight,39-class Baseline MobileNetV2,0.814516,0.673333,0.737226,150
+Tomato___Early_blight,39-class Fine-Tuned MobileNetV2,0.679144,0.846667,0.753709,150
+Tomato___Early_blight,39-class Augmentation v2 (2 epochs),0.792453,0.560000,0.656250,150
+Strawberry___Leaf_scorch,39-class Baseline MobileNetV2,0.994012,0.994012,0.994012,167
+Strawberry___Leaf_scorch,39-class Fine-Tuned MobileNetV2,0.994012,0.994012,0.994012,167
+Strawberry___Leaf_scorch,39-class Augmentation v2 (2 epochs),0.994012,0.994012,0.994012,167

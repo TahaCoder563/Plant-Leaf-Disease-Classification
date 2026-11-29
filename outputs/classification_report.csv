@@ -1,0 +1,8 @@
+class,precision,recall,f1_score,support
+Tomato___Bacterial_spot,0.935103,0.990625,0.962064,320
+Tomato___Early_blight,0.884298,0.713333,0.789668,150
+Tomato___Late_blight,0.924915,0.944251,0.934483,287
+Tomato___healthy,0.979508,0.995833,0.987603,240
+macro_avg,0.930956,0.911011,0.918454,997
+weighted_avg,0.935216,0.936810,0.934335,997
+accuracy,,,0.936810,997

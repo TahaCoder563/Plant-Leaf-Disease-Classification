@@ -1,0 +1,41 @@
+{
+  "starting_checkpoint": "models\\multiclass_39_aug_v2\\leaf_disease_mobilenetv2_39_aug_v2.keras",
+  "output_checkpoint": "models\\multiclass_39_aug_v2_cont\\leaf_disease_mobilenetv2_39_aug_v2_cont.keras",
+  "epochs_max": 6,
+  "unfreeze_last_n_non_bn": 20,
+  "batch_norm_frozen": true,
+  "optimizer": "Adam",
+  "learning_rate": 5e-06,
+  "loss": "sparse_categorical_crossentropy",
+  "batch_size": 32,
+  "seed": 42,
+  "early_stopping": {
+    "monitor": "val_loss",
+    "patience": 3,
+    "restore_best_weights": true
+  },
+  "model_checkpoint": {
+    "monitor": "val_loss",
+    "save_best_only": true
+  },
+  "class_weights_enabled": true,
+  "param_counts": {
+    "total_params": 2307943,
+    "trainable_params": 1244839,
+    "non_trainable_params": 1063104
+  },
+  "augmentation_layers": [
+    "random_flip",
+    "random_rotation",
+    "random_zoom",
+    "random_translation",
+    "random_brightness",
+    "random_contrast",
+    "random_saturation",
+    "random_hue"
+  ],
+  "elapsed_seconds": 12848.16,
+  "best_epoch": 4,
+  "best_val_loss": 0.29777801036834717,
+  "best_val_accuracy": 0.9028915762901306
+}

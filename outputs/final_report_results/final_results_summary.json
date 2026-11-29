@@ -1,0 +1,93 @@
+{
+  "evaluated_test_set": {
+    "dataset": "dataset/all_classes_split/test/",
+    "total_images": 8351,
+    "num_classes": 39,
+    "source_file": "outputs/model_comparison_39_aug_v2/three_way_summary.json",
+    "overall_comparison": {
+      "baseline": {
+        "model_path": "models/multiclass_39/leaf_disease_mobilenetv2_39.keras",
+        "accuracy": 0.9470722069213268,
+        "macro_precision": 0.9386260793133578,
+        "macro_recall": 0.9386379868906857,
+        "macro_f1": 0.9366531935276333,
+        "weighted_precision": 0.9503243742162354,
+        "weighted_recall": 0.9470722069213268,
+        "weighted_f1": 0.9475188591135092
+      },
+      "finetuned": {
+        "model_path": "models/multiclass_39_finetuned/leaf_disease_mobilenetv2_39_ft.keras",
+        "accuracy": 0.9523410370015567,
+        "macro_precision": 0.9431424456645467,
+        "macro_recall": 0.9490537335653638,
+        "macro_f1": 0.9445636643697204,
+        "weighted_precision": 0.9562874637298463,
+        "weighted_recall": 0.9523410370015567,
+        "weighted_f1": 0.9532456285795392
+      },
+      "aug_v2": {
+        "model_path": "models/multiclass_39_aug_v2/leaf_disease_mobilenetv2_39_aug_v2.keras",
+        "accuracy": 0.8778589390492156,
+        "macro_precision": 0.8773845038503535,
+        "macro_recall": 0.8614880524612016,
+        "macro_f1": 0.8440317786222582,
+        "weighted_precision": 0.9123417228021959,
+        "weighted_recall": 0.8778589390492156,
+        "weighted_f1": 0.8777993913516423
+      }
+    },
+    "focus_classes": {
+      "Tomato___Early_blight": {
+        "support": 150,
+        "baseline": {
+          "precision": 0.8145161290322581,
+          "recall": 0.6733333333333333,
+          "f1_score": 0.7372262773722629
+        },
+        "finetuned": {
+          "precision": 0.679144385026738,
+          "recall": 0.8466666666666667,
+          "f1_score": 0.7537091988130564
+        },
+        "aug_v2": {
+          "precision": 0.7924528301886793,
+          "recall": 0.56,
+          "f1_score": 0.65625
+        }
+      },
+      "Strawberry___Leaf_scorch": {
+        "support": 167,
+        "baseline": {
+          "precision": 0.9940119760479041,
+          "recall": 0.9940119760479041,
+          "f1_score": 0.9940119760479041
+        },
+        "finetuned": {
+          "precision": 0.9940119760479041,
+          "recall": 0.9940119760479041,
+          "f1_score": 0.9940119760479041
+        },
+        "aug_v2": {
+          "precision": 0.9940119760479041,
+          "recall": 0.9940119760479041,
+          "f1_score": 0.9940119760479041
+        }
+      }
+    }
+  },
+  "continued_aug_v2_validation_only": {
+    "model_path": "models/multiclass_39_aug_v2_cont/leaf_disease_mobilenetv2_39_aug_v2_cont.keras",
+    "source_files": [
+      "outputs/multiclass_39_aug_v2_cont/training_history.csv",
+      "outputs/multiclass_39_aug_v2_cont/experiment_config.json"
+    ],
+    "evaluated_on_test_set": false,
+    "continuation_epochs_completed": 6,
+    "best_epoch": 4,
+    "best_val_accuracy": 0.9028915762901306,
+    "best_val_loss": 0.29777801036834717,
+    "best_val_macro_f1": 0.8727643028529269,
+    "note": "Validation metrics only (8,300 validation images); not yet evaluated on the held-out test set."
+  },
+  "selected_application_model": "models/multiclass_39_finetuned/leaf_disease_mobilenetv2_39_ft.keras"
+}
